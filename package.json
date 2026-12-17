@@ -1,0 +1,11 @@
+{
+  "name": "u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A program that writes one line to /output/entry.txt: the funniest one-line excuse for eating the last Christmas cookie, 120 characters at most.",
+  "license": "MIT",
+  "scripts": {
+    "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts"
+  }
+}
